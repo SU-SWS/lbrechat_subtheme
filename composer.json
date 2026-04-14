@@ -1,0 +1,9 @@
+{
+  "name": "su-sws/lbrechat_subtheme",
+  "description": "Stanford LBRE Chat subtheme with Dialogflow Messenger.",
+  "type": "drupal-custom-theme",
+  "homepage": "https://github.com/SU-SWS/lbrechat_subtheme",
+  "authors": [],
+  "license": "GPL-2.0-or-later",
+  "minimum-stability": "dev"
+}
